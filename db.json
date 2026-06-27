@@ -1,0 +1,145 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "username": "perumallaraja3@gmail.com",
+      "email": "perumallaraja3@gmail.com",
+      "password": "Perumalla@123",
+      "id": "x5WjO4D2xc8"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Devara",
+      "hero": "N. T. Rama Rao Jr.",
+      "heroine": "Janhvi Kapoor",
+      "director": "Koratala Siva",
+      "genre": "Action Drama",
+      "language": "Telugu",
+      "year": 2024,
+      "image": "https://static.toiimg.com/photo/113587323.cms?resizemode=4",
+      "description": "A powerful action drama set in the coastal regions, featuring intense emotions and action sequences.",
+      "rating": 4.7,
+      "budget": "High",
+      "duration": "2h 57m",
+      "famousFor": "Action Sequences",
+      "songs": [
+        "Fear Song",
+        "Chuttamalle",
+        "Daavudi"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Pushpa 2: The Rule",
+      "hero": "Allu Arjun",
+      "heroine": "Rashmika Mandanna",
+      "director": "Sukumar",
+      "genre": "Action Crime",
+      "language": "Telugu",
+      "year": 2024,
+      "image": "https://wallpaperaccess.com/full/9557465.jpg",
+      "description": "Pushpa Raj continues his rise in the red sandalwood smuggling empire.",
+      "rating": 4.9,
+      "budget": "High",
+      "duration": "3h 20m",
+      "famousFor": "Mass Dialogues",
+      "songs": [
+        "Pushpa Pushpa",
+        "Sooseki",
+        "Kissik"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "The Raja Saab",
+      "hero": "Prabhas",
+      "heroine": "Malavika Mohanan",
+      "director": "Maruthi",
+      "genre": "Horror Comedy",
+      "language": "Telugu",
+      "year": 2025,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.lcAwQfSraVS17T9wmNdUJAHaLl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "A horror comedy entertainer packed with fun, romance, and supernatural elements.",
+      "rating": 4.5,
+      "budget": "High",
+      "duration": "2h 45m",
+      "famousFor": "Comedy and Horror",
+      "songs": [
+        "Raja Theme",
+        "Love Melody",
+        "Dance Beat"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Guntur Kaaram",
+      "hero": "Mahesh Babu",
+      "heroine": "Sreeleela",
+      "director": "Trivikram Srinivas",
+      "genre": "Action Family Drama",
+      "language": "Telugu",
+      "year": 2024,
+      "image": "https://image.tmdb.org/t/p/original/6wRGuOf5k9x04A3wz6w7BrzRRJ2.jpg",
+      "description": "A mass action entertainer with family emotions and powerful performances.",
+      "rating": 4.4,
+      "budget": "High",
+      "duration": "2h 39m",
+      "famousFor": "Mass Action",
+      "songs": [
+        "Dum Masala",
+        "Oh My Baby",
+        "Kurchi Madathapetti"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Peddi",
+      "hero": "Ram Charan",
+      "heroine": "Janhvi Kapoor",
+      "director": "Buchi Babu Sana",
+      "genre": "Sports Drama",
+      "language": "Telugu",
+      "year": 2026,
+      "image": "https://tse1.explicit.bing.net/th/id/OIF.AP0wrgApJFSkgzW5V2DZpg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "A sports-based emotional drama showcasing determination and ambition.",
+      "rating": 4.8,
+      "budget": "High",
+      "duration": "3h",
+      "famousFor": "Sports Drama",
+      "songs": [
+        "Victory Anthem",
+        "Rise Up",
+        "Champion Theme"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Salaar",
+      "hero": "Prabhas",
+      "heroine": "Shruti Haasan",
+      "director": "Prashanth Neel",
+      "genre": "Action Thriller",
+      "language": "Telugu",
+      "year": 2023,
+      "image": "https://tse3.mm.bing.net/th/id/OIP.PGJDTDyRAWbBTcb-OYsrBwHaKt?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "description": "An action-packed story of friendship, power, and betrayal.",
+      "rating": 4.8,
+      "budget": "High",
+      "duration": "2h 55m",
+      "famousFor": "Action Scenes",
+      "songs": [
+        "Sooreede",
+        "Vinaraa",
+        "Sound of Salaar"
+      ]
+    }
+  ]
+ 
+}
